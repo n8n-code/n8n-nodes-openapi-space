@@ -1,0 +1,1 @@
+export { authDescription } from './auth';
