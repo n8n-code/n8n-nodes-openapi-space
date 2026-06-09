@@ -53,9 +53,13 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Auth | Post log out from openapi space, Post check whether or not you are authenticated |
+<details>
+<summary><b>Auth</b> (2 operations)</summary>
+
+- Post Log out from OpenAPI space
+- Post Check whether or not you are authenticated
+
+</details>
 
 ---
 

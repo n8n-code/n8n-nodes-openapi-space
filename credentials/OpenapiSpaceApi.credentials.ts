@@ -8,7 +8,7 @@ import type {
 export class OpenapiSpaceApi implements ICredentialType {
 	name = 'N8nDevOpenapiSpaceApi';
 
-	displayName = 'openapi-space API';
+	displayName = 'Openapi Space API';
 
 	icon: Icon = { light: 'file:../nodes/OpenapiSpace/openapi-space.png', dark: 'file:../nodes/OpenapiSpace/openapi-space.dark.png' };
 
@@ -22,7 +22,7 @@ export class OpenapiSpaceApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your openapi-space API server',
+			description: 'The base URL of your Openapi Space API server',
 		},
 		{
 			displayName: 'API Key',

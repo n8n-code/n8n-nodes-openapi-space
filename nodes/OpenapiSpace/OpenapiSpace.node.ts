@@ -3,14 +3,14 @@ import { authDescription } from './resources/auth';
 
 export class OpenapiSpace implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'openapi-space',
+		displayName: 'Openapi Space',
 		name: 'N8nDevOpenapiSpace',
 		icon: { light: 'file:./openapi-space.png', dark: 'file:./openapi-space.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'The API for OpenAPI space.',
-		defaults: { name: 'openapi-space' },
+		defaults: { name: 'Openapi Space' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
